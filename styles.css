@@ -8,6 +8,13 @@ body {
   font-family: sans-serif;
   color: #1B4332;
   background: #FAF7F0;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img {
+  display: block;
+  max-width: 100%;
 }
 
 a {
