@@ -43,13 +43,17 @@ a {
   font-size: 14px;
 }
 
-main {
-  padding: 24px 20px;
+.vn-pagetitle {
+  padding: 28px 20px 18px;
 }
 
 h1 {
   font-size: 28px;
   margin-bottom: 8px;
+}
+
+.vn-list {
+  padding: 8px 20px 40px;
 }
 
 .vn-footer {
