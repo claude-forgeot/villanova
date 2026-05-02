@@ -6,10 +6,16 @@
 
 body {
   font-family: sans-serif;
-  color: #222;
-  background: #fff;
+  color: #1B4332;
+  background: #FAF7F0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
 }
 
 h1 {
   padding: 20px;
+  font-size: 28px;
 }
