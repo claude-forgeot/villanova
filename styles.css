@@ -15,7 +15,39 @@ a {
   text-decoration: none;
 }
 
+.vn-header {
+  background: #1B4332;
+  color: #FAF7F0;
+}
+
+.vn-header__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+}
+
+.vn-logo {
+  font-weight: 600;
+  font-size: 18px;
+  color: #FAF7F0;
+}
+
+.vn-nav {
+  display: flex;
+  gap: 24px;
+}
+
+.vn-nav a {
+  color: #FAF7F0;
+  font-size: 14px;
+}
+
+main {
+  padding: 24px 20px;
+}
+
 h1 {
-  padding: 20px;
   font-size: 28px;
+  margin-bottom: 8px;
 }
