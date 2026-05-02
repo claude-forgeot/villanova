@@ -51,3 +51,36 @@ h1 {
   font-size: 28px;
   margin-bottom: 8px;
 }
+
+.vn-footer {
+  background: #1B4332;
+  color: #FAF7F0;
+  padding: 32px 20px;
+}
+
+.vn-footer__cols {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.vn-footer__coltitle {
+  font-size: 13px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.vn-footer ul {
+  list-style: none;
+}
+
+.vn-footer ul li {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.vn-footer__sig {
+  font-size: 13px;
+  opacity: 0.85;
+}
