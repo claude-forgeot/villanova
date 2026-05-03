@@ -63,6 +63,28 @@ h1 {
   padding: 8px 20px 40px;
 }
 
+.vn-breadcrumb-nav {
+  padding: 16px 20px 0;
+}
+
+.vn-breadcrumb {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  font-size: 14px;
+}
+
+.vn-breadcrumb li + li::before {
+  content: "›";
+  margin-right: 8px;
+  opacity: 0.5;
+}
+
+.vn-breadcrumb a {
+  text-decoration: underline;
+}
+
 .vn-footer {
   background: #1B4332;
   color: #FAF7F0;
