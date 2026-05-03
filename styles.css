@@ -85,6 +85,40 @@ h1 {
   text-decoration: underline;
 }
 
+.vn-event-header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 24px 20px;
+}
+
+.vn-event-title {
+  font-size: 1.95rem;
+  line-height: 1.2;
+}
+
+.vn-cat {
+  font-size: 13px;
+  text-transform: uppercase;
+  color: #BC4B2A;
+  letter-spacing: 0.1em;
+}
+
+.vn-event-meta {
+  font-size: 15px;
+  opacity: 0.7;
+}
+
+.vn-event-description {
+  margin: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 65ch;
+}
+
 .vn-footer {
   background: #1B4332;
   color: #FAF7F0;
