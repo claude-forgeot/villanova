@@ -156,6 +156,26 @@ h1 {
   margin-top: 2px;
 }
 
+.vn-event-back {
+  padding: 8px 20px 32px;
+}
+
+.vn-event-back__link {
+  display: inline-flex;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 1px solid #1B4332;
+  color: #1B4332;
+  background: #FAF7F0;
+}
+
+.vn-event-back__link:hover {
+  background: #F2EBDC;
+}
+
 .vn-footer {
   background: #1B4332;
   color: #FAF7F0;
