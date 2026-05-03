@@ -109,14 +109,51 @@ h1 {
   opacity: 0.7;
 }
 
+.vn-event-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin: 24px 20px;
+}
+
 .vn-event-description {
-  margin: 0 20px;
   display: flex;
   flex-direction: column;
   gap: 14px;
   font-size: 16px;
   line-height: 1.6;
   max-width: 65ch;
+}
+
+.vn-event-infos {
+  background: #F2EBDC;
+  padding: 24px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.vn-event-infos__title {
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.vn-event-infos__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 15px;
+}
+
+.vn-event-infos__list dt {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.vn-event-infos__list dd {
+  margin-top: 2px;
 }
 
 .vn-footer {
