@@ -1,7 +1,48 @@
+$breakpoint-tablet: 600px;
+$breakpoint-desktop: 768px;
+$breakpoint-large: 1280px;
+
+@mixin tablet {
+  @media (min-width: $breakpoint-tablet) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: $breakpoint-desktop) {
+    @content;
+  }
+}
+
+@mixin large {
+  @media (min-width: $breakpoint-large) {
+    @content;
+  }
+}
+
 :root {
   --primary: #1B4332;
   --cream: #FAF7F0;
   --cream-warm: #F2EBDC;
   --terracotta: #BC4B2A;
+  --terracotta-dark: #A33D22;
   --white: #FFFFFF;
+
+  --font: sans-serif;
+
+  --r-md: 8px;
+
+  --gutter: 20px;
+}
+
+@include desktop {
+  :root {
+    --gutter: 40px;
+  }
+}
+
+@include large {
+  :root {
+    --gutter: 56px;
+  }
 }
