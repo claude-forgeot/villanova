@@ -91,3 +91,43 @@
     margin-top: 18px;
   }
 }
+
+.vn-pagetitle {
+  background: var(--cream);
+  padding: 28px var(--gutter) 18px;
+
+  @include desktop {
+    padding: 72px 40px 32px;
+  }
+}
+
+.vn-subtitle {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--primary);
+  margin-top: 10px;
+
+  @include desktop {
+    font-size: 1rem;
+    max-width: 640px;
+  }
+}
+
+.vn-list {
+  padding: 8px var(--gutter) 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  @include desktop {
+    padding: 16px var(--gutter) 80px;
+  }
+}
+
+.vn-cat {
+  font-weight: 500;
+  font-size: 0.8125rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+}
