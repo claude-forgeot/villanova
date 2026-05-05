@@ -38,3 +38,43 @@ export function renderEmpty(message) {
   p.textContent = message;
   return p;
 }
+
+export function renderDetail(event, container) {
+  container.replaceChildren();
+
+  const header = document.createElement("header");
+  header.className = "vn-event-header";
+
+  const cat = document.createElement("p");
+  cat.className = "vn-cat";
+  cat.textContent = event.category;
+  header.appendChild(cat);
+
+  const title = document.createElement("h1");
+  title.className = "vn-event-title";
+  title.textContent = event.title;
+  header.appendChild(title);
+
+  if (event.dateLabel || event.locationName) {
+    const meta = document.createElement("p");
+    meta.className = "vn-event-meta";
+    meta.textContent = [event.dateLabel, event.locationName].filter(Boolean).join(" - ");
+    header.appendChild(meta);
+  }
+
+  const description = document.createElement("div");
+  description.className = "vn-event-description";
+  for (const para of event.longDescriptionParagraphs) {
+    const p = document.createElement("p");
+    p.textContent = para;
+    description.appendChild(p);
+  }
+
+  container.appendChild(header);
+  container.appendChild(description);
+}
+
+export function updatePageTitle(event) {
+  document.title = `${event.title} - Villanova`;
+}
+
