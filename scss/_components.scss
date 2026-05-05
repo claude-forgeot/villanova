@@ -119,9 +119,67 @@
   flex-direction: column;
   gap: 18px;
 
+  @include tablet {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 20px;
+  }
+
   @include desktop {
     padding: 16px var(--gutter) 80px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px 28px;
   }
+
+  @include large {
+    gap: 40px 36px;
+  }
+}
+
+.vn-card {
+  background: var(--cream);
+  border: 1px solid rgba(27, 67, 50, 0.12);
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+
+  &__link {
+    display: flex;
+    flex-direction: column;
+    color: inherit;
+    height: 100%;
+  }
+
+  &__body {
+    padding: 16px 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  &__title {
+    font-weight: 600;
+    font-size: 1.35rem;
+    line-height: 1.25;
+    color: var(--primary);
+
+    @include desktop {
+      font-size: 1.56rem;
+    }
+  }
+
+  &__meta {
+    font-size: 14px;
+    color: var(--primary);
+    opacity: 0.7;
+    line-height: 1.5;
+  }
+}
+
+.vn-list__empty {
+  padding: 24px var(--gutter);
+  color: var(--primary);
 }
 
 .vn-cat {
