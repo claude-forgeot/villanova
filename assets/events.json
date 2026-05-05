@@ -1,0 +1,161 @@
+{
+  "total": 6,
+  "events": [
+    {
+      "uid": 12001,
+      "slug": "photographies-port-industriel",
+      "title": "Photographies du port industriel",
+      "description": "Trente tirages issus du fonds municipal autour des activités portuaires de VilleNova entre 1965 et 1995.",
+      "longDescription": "Cette exposition rassemble une trentaine de tirages issus du fonds municipal, autour des activités portuaires de VilleNova entre 1965 et 1995. Le port industriel, longtemps fermé au public, témoigne d’une mémoire ouvrière encore vive dans les quartiers nord.\n\nLes photographes Marie Allard et Henri Leblanc accompagnent le parcours à travers leurs propres clichés et des archives inédites de la chambre de commerce.\n\nUne visite guidée est proposée chaque samedi à 14 h. L’accrochage occupe les deux salles de la galerie municipale, dont une partie reste accessible jusqu’à fin juin.",
+      "image": {
+        "base": "https://images.unsplash.com/",
+        "filename": "photo-1517400508447-f8dd518b86db"
+      },
+      "imageAlt": "Vue d’ensemble du port industriel de VilleNova, grues et navires en arrière-plan.",
+      "keywords": ["exposition"],
+      "category": "Exposition",
+      "locationUid": 9001,
+      "location": {
+        "name": "Galerie municipale",
+        "address": "14 rue de la République, VilleNova"
+      },
+      "timings": [
+        { "begin": "2026-05-12T10:00:00+02:00", "end": "2026-06-30T18:00:00+02:00" }
+      ],
+      "dateLabel": "Du 12 mai au 30 juin",
+      "tarif": "Entrée libre",
+      "horaires": "Du mardi au dimanche, 10 h – 18 h",
+      "accessibilite": "Accessible PMR · Sous-titrage non précisé"
+    },
+    {
+      "uid": 12002,
+      "slug": "quatuor-cordes-tilleuls",
+      "title": "Quatuor à cordes, salle des Tilleuls",
+      "description": "Quatre musiciens du Conservatoire interprètent un programme classique et contemporain à l’auditorium.",
+      "longDescription": "Le Quatuor des Tilleuls réunit quatre musiciens issus du Conservatoire de VilleNova autour d’un programme mêlant pages classiques (Mozart, Schubert) et compositions contemporaines.\n\nLa soirée s’ouvre par une présentation des œuvres en présence de la cheffe de chœur municipale. Un échange avec le public clôt la représentation.\n\nLes places sont réservables en ligne, billetterie sur place une heure avant le concert dans la limite des disponibilités.",
+      "image": {
+        "base": "https://images.unsplash.com/",
+        "filename": "photo-1501386761578-eac5c94b800a"
+      },
+      "imageAlt": "Concert en salle, musiciens vus de profil avec leurs instruments.",
+      "keywords": ["concert"],
+      "category": "Concert",
+      "locationUid": 9002,
+      "location": {
+        "name": "Auditorium des Tilleuls",
+        "address": "5 allée des Tilleuls, VilleNova"
+      },
+      "timings": [
+        { "begin": "2026-05-15T20:30:00+02:00", "end": "2026-05-15T22:30:00+02:00" }
+      ],
+      "dateLabel": "Vendredi 15 mai · 20 h 30",
+      "tarif": "12 € · 8 € tarif réduit",
+      "horaires": "Ouverture des portes 20 h",
+      "accessibilite": "Accessible PMR · Boucle magnétique"
+    },
+    {
+      "uid": 12003,
+      "slug": "theatre-rue-liberte",
+      "title": "Théâtre de rue, place de la Liberté",
+      "description": "Trois compagnies investissent la place de la Liberté pour une après-midi de spectacles en plein air.",
+      "longDescription": "Trois compagnies invitées par la direction culturelle de VilleNova investissent la place de la Liberté le temps d’une après-midi : théâtre gestuel, marionnettes géantes et improvisation participative.\n\nLe parcours est libre et gratuit, conçu pour un public familial. Les représentations se succèdent toutes les quarante minutes entre 18 h et 22 h.\n\nEn cas d’intempéries majeures, les spectacles sont reportés au dimanche 17 mai à la halle Saint-Roch (annonce sur le site VillaNova et les réseaux de la collectivité).",
+      "image": {
+        "base": "https://images.unsplash.com/",
+        "filename": "photo-1503095396549-807759245b35"
+      },
+      "imageAlt": "Spectacle de rue avec une foule rassemblée autour des artistes.",
+      "keywords": ["spectacle"],
+      "category": "Spectacle",
+      "locationUid": 9003,
+      "location": {
+        "name": "Place de la Liberté",
+        "address": "Place de la Liberté, VilleNova"
+      },
+      "timings": [
+        { "begin": "2026-05-16T18:00:00+02:00", "end": "2026-05-16T22:00:00+02:00" }
+      ],
+      "dateLabel": "Samedi 16 mai · 18 h",
+      "tarif": "Gratuit",
+      "horaires": "Représentations toutes les 40 min entre 18 h et 22 h",
+      "accessibilite": "Plain-pied · Spectacles visuels et sonores"
+    },
+    {
+      "uid": 12004,
+      "slug": "atelier-eveil-musical",
+      "title": "Atelier d’éveil musical, 4 à 7 ans",
+      "description": "Une heure de découverte sonore avec percussions, chants et écoute, encadrée par une intervenante du Conservatoire.",
+      "longDescription": "L’atelier d’éveil musical accueille les enfants de 4 à 7 ans pour une heure de découverte sensorielle : percussions corporelles, comptines collectives, écoute d’instruments traditionnels et improvisations guidées.\n\nL’animation est confiée à Léa Marchand, intervenante du Conservatoire de VilleNova, formée à la pédagogie Dalcroze.\n\nL’atelier se tient dans la salle modulable de la médiathèque centrale. Inscription préalable obligatoire à l’accueil de la médiathèque ou par téléphone, jauge limitée à douze enfants.",
+      "image": {
+        "base": "https://images.unsplash.com/",
+        "filename": "photo-1503676260728-1c00da094a0b"
+      },
+      "imageAlt": "Enfants en cercle participant à un atelier musical.",
+      "keywords": ["famille"],
+      "category": "Famille",
+      "locationUid": 9004,
+      "location": {
+        "name": "Médiathèque centrale",
+        "address": "8 cours Jean-Moulin, VilleNova"
+      },
+      "timings": [
+        { "begin": "2026-05-13T15:00:00+02:00", "end": "2026-05-13T16:00:00+02:00" }
+      ],
+      "dateLabel": "Mercredi 13 mai · 15 h",
+      "tarif": "5 € par enfant · gratuit avec carte famille VilleNova",
+      "horaires": "Une heure, accueil 10 min avant",
+      "accessibilite": "Accessible PMR · Atelier accompagné par un parent"
+    },
+    {
+      "uid": 12005,
+      "slug": "initiation-poterie",
+      "title": "Initiation au tournage de poterie",
+      "description": "Atelier d’initiation au tour mécanique, deux heures, à partir de 14 ans, places limitées.",
+      "longDescription": "L’atelier d’initiation au tournage est encadré par Tom Bertrand, céramiste installé aux Forges depuis huit ans. Chaque participant repart avec sa pièce, cuite et émaillée à l’atelier deux semaines plus tard.\n\nLa séance dure deux heures et alterne démonstration, manipulation guidée du tour mécanique et finitions à la main. Tablier fourni, vêtements pratiques recommandés.\n\nÀ partir de 14 ans. L’atelier est limité à six personnes pour garantir un encadrement individualisé. Inscriptions par formulaire en ligne sur le site de la collectivité.",
+      "image": {
+        "base": "https://images.unsplash.com/",
+        "filename": "photo-1493106819501-66d381c466f1"
+      },
+      "imageAlt": "Mains travaillant l’argile sur un tour de poterie.",
+      "keywords": ["atelier"],
+      "category": "Atelier",
+      "locationUid": 9005,
+      "location": {
+        "name": "Atelier des Forges",
+        "address": "22 quai des Forges, VilleNova"
+      },
+      "timings": [
+        { "begin": "2026-05-14T19:00:00+02:00", "end": "2026-05-14T21:00:00+02:00" }
+      ],
+      "dateLabel": "Jeudi 14 mai · 19 h",
+      "tarif": "25 € · matériel et cuisson inclus",
+      "horaires": "Deux heures, séance unique",
+      "accessibilite": "Atelier au rez-de-chaussée · Accessible PMR sur demande"
+    },
+    {
+      "uid": 12006,
+      "slug": "rencontres-jeune-creation",
+      "title": "Rencontres de la scène jeune création",
+      "description": "Trois jours de festival pluridisciplinaire dédiés aux artistes émergents : musique, performance, arts visuels.",
+      "longDescription": "Pour sa quatrième édition, le festival des Rencontres de la scène jeune création investit la friche des Anciens Docks pendant trois jours. La programmation 2026 met en avant huit projets sélectionnés par un comité d’habitants et de professionnels.\n\nMusique live, performances, installations et table ronde sur les conditions de la création émergente en région : le programme alterne moments collectifs et formats plus intimes en petits espaces.\n\nL’entrée est libre sur l’ensemble du site. Une restauration coopérative est proposée par les associations partenaires. Accès en transports en commun encouragé (lignes 4 et 12).",
+      "image": {
+        "base": "https://images.unsplash.com/",
+        "filename": "photo-1533174072545-7a4b6ad7a6c3"
+      },
+      "imageAlt": "Foule devant une scène lors d’un festival jeune création.",
+      "keywords": ["festival"],
+      "category": "Festival",
+      "locationUid": 9006,
+      "location": {
+        "name": "Friche des Anciens Docks",
+        "address": "1 esplanade des Docks, VilleNova"
+      },
+      "timings": [
+        { "begin": "2026-05-22T17:00:00+02:00", "end": "2026-05-24T23:00:00+02:00" }
+      ],
+      "dateLabel": "Du 22 au 24 mai",
+      "tarif": "Entrée libre",
+      "horaires": "Vendredi 17 h – 23 h · Samedi 14 h – 23 h · Dimanche 14 h – 22 h",
+      "accessibilite": "Site partiellement accessible PMR · Plan détaillé sur place"
+    }
+  ]
+}
