@@ -24,8 +24,29 @@
 
 <main>
   <section class="vn-pagetitle">
-    <h1>Evenements a venir</h1>
-    <p>Spectacles, expositions et rencontres a VilleNova.</p>
+    <h1 class="vn-h1">Evenements a venir</h1>
+    <p class="vn-subtitle">Spectacles, expositions et rencontres a VilleNova.</p>
+  </section>
+
+  <section class="vn-filters" aria-label="Filtres et recherche">
+    <div class="vn-filterblock" aria-labelledby="lbl-categorie">
+      <div class="vn-filterlabel" id="lbl-categorie">Categorie</div>
+      <div class="vn-chiprow">
+        <button class="vn-chip" type="button" aria-pressed="false">Concert</button>
+        <button class="vn-chip" type="button" aria-pressed="false">Exposition</button>
+        <button class="vn-chip" type="button" aria-pressed="false">Spectacle</button>
+        <button class="vn-chip" type="button" aria-pressed="false">Famille</button>
+        <button class="vn-chip" type="button" aria-pressed="false">Atelier</button>
+        <button class="vn-chip" type="button" aria-pressed="false">Festival</button>
+      </div>
+    </div>
+
+    <div class="vn-searchblock">
+      <label for="recherche" class="vn-filterlabel">Rechercher</label>
+      <input type="search" id="recherche" class="vn-search" placeholder="Titre d'un evenement..." autocomplete="off">
+    </div>
+
+    <p class="vn-counter" aria-live="polite">Chargement de l'agenda...</p>
   </section>
 
   <section class="vn-list" aria-label="Liste des evenements">
