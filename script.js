@@ -1,22 +1,29 @@
 import { fetchEvents } from "./modules/api.js";
 import { mapEvents } from "./modules/mapping.js";
 import { renderCard, renderEmpty } from "./modules/render.js";
+import { initFilters } from "./modules/filters.js";
 
-async function init() {
-  const listEl = document.querySelector(".vn-list");
-  if (!listEl) return;
-
-  const data = await fetchEvents();
-  const events = mapEvents(data.events ?? []);
-
-  listEl.replaceChildren();
+function renderList(events, container) {
+  container.replaceChildren();
   if (events.length === 0) {
-    listEl.appendChild(renderEmpty("Aucun evenement pour le moment."));
+    container.appendChild(renderEmpty("Aucun evenement ne correspond a votre selection."));
     return;
   }
   for (const event of events) {
-    listEl.appendChild(renderCard(event));
+    container.appendChild(renderCard(event));
   }
+}
+
+async function init() {
+  const listEl = document.querySelector(".vn-list");
+  const counterEl = document.querySelector(".vn-counter");
+  const chipsContainer = document.querySelector('[aria-labelledby="lbl-categorie"]');
+  const searchInput = document.querySelector(".vn-search");
+  if (!listEl || !counterEl || !chipsContainer || !searchInput) return;
+
+  const data = await fetchEvents();
+  const events = mapEvents(data.events ?? []);
+  initFilters({ chipsContainer, searchInput, counterEl, listEl, allEvents: events, renderList });
 }
 
 document.addEventListener("DOMContentLoaded", init);
