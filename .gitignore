@@ -4,7 +4,10 @@ dist/
 *.log
 .env
 .env.local
+
+# Credentials OpenAgenda (UID agenda + clé API), voir assets/config.local.example.js
+assets/config.local.js
 .vscode/
 .idea/
-css/
 *.css.map
+.sass-cache/
