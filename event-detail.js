@@ -1,3 +1,4 @@
+import { fetchEvents } from "./modules/api.js";
 import { mapEvents } from "./modules/mapping.js";
 import { renderDetail, updatePageTitle } from "./modules/render.js";
 
@@ -9,8 +10,7 @@ async function init() {
   const slug = params.get("slug");
   if (!slug) return;
 
-  const response = await fetch("assets/events.json");
-  const data = await response.json();
+  const data = await fetchEvents();
   const events = mapEvents(data.events ?? []);
   const event = events.find((e) => e.slug === slug);
   if (!event) return;

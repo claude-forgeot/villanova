@@ -1,3 +1,4 @@
+import { fetchEvents } from "./modules/api.js";
 import { mapEvents } from "./modules/mapping.js";
 import { renderCard, renderEmpty } from "./modules/render.js";
 
@@ -5,8 +6,7 @@ async function init() {
   const listEl = document.querySelector(".vn-list");
   if (!listEl) return;
 
-  const response = await fetch("assets/events.json");
-  const data = await response.json();
+  const data = await fetchEvents();
   const events = mapEvents(data.events ?? []);
 
   listEl.replaceChildren();
