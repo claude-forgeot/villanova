@@ -1,8 +1,11 @@
 import { fetchEvents } from "./modules/api.js";
 import { mapEvents } from "./modules/mapping.js";
 import { renderDetail, updatePageTitle } from "./modules/render.js";
+import { initNav } from "./modules/nav.js";
 
 async function init() {
+  initNav();
+
   const article = document.querySelector(".vn-event");
   if (!article) return;
 

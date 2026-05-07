@@ -2,6 +2,7 @@ import { fetchEvents } from "./modules/api.js";
 import { mapEvents } from "./modules/mapping.js";
 import { renderCard, renderEmpty } from "./modules/render.js";
 import { initFilters } from "./modules/filters.js";
+import { initNav } from "./modules/nav.js";
 
 function renderList(events, container) {
   container.replaceChildren();
@@ -15,6 +16,8 @@ function renderList(events, container) {
 }
 
 async function init() {
+  initNav();
+
   const listEl = document.querySelector(".vn-list");
   const counterEl = document.querySelector(".vn-counter");
   const chipsContainer = document.querySelector('[aria-labelledby="lbl-categorie"]');
