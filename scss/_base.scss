@@ -1,5 +1,13 @@
 @use "variables" as *;
 
+@font-face {
+  font-family: "Inter Variable";
+  src: url("assets/fonts/inter-latin-variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;

@@ -6,7 +6,7 @@
   --terracotta: #BC4B2A;
   --terracotta-dark: #A33D22;
   --white: #FFFFFF;
-  --font: sans-serif;
+  --font: "Inter Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
   --r-md: 8px;
   --gutter: 20px;
 }
@@ -20,6 +20,13 @@
   :root {
     --gutter: 56px;
   }
+}
+@font-face {
+  font-family: "Inter Variable";
+  src: url("assets/fonts/inter-latin-variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
 }
 * {
   box-sizing: border-box;
