@@ -275,6 +275,46 @@ html, body {
   opacity: 0.55;
 }
 
+.vn-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 0 var(--gutter) 32px;
+}
+@media (min-width: 768px) {
+  .vn-pagination {
+    padding-bottom: 56px;
+  }
+}
+
+.vn-pagination__btn {
+  font-family: var(--font);
+  font-weight: 500;
+  font-size: 0.95rem;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--primary);
+  background: var(--cream);
+  color: var(--primary);
+  cursor: pointer;
+}
+.vn-pagination__btn:hover:not([disabled]) {
+  background: var(--cream-warm);
+}
+.vn-pagination__btn[disabled] {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.vn-pagination__status {
+  font-size: 0.95rem;
+  color: var(--primary);
+  min-width: 110px;
+  text-align: center;
+}
+
 .vn-list {
   padding: 8px var(--gutter) 40px;
   display: flex;

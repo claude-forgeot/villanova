@@ -19,11 +19,12 @@ async function init() {
   const counterEl = document.querySelector(".vn-counter");
   const chipsContainer = document.querySelector('[aria-labelledby="lbl-categorie"]');
   const searchInput = document.querySelector(".vn-search");
-  if (!listEl || !counterEl || !chipsContainer || !searchInput) return;
+  const paginationNav = document.querySelector(".vn-pagination");
+  if (!listEl || !counterEl || !chipsContainer || !searchInput || !paginationNav) return;
 
   const data = await fetchEvents();
   const events = mapEvents(data.events ?? []);
-  initFilters({ chipsContainer, searchInput, counterEl, listEl, allEvents: events, renderList });
+  initFilters({ chipsContainer, searchInput, paginationNav, counterEl, listEl, allEvents: events, renderList });
 }
 
 document.addEventListener("DOMContentLoaded", init);
