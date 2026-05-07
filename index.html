@@ -10,6 +10,8 @@
 </head>
 <body>
 
+<a href="#contenu" class="vn-skip">Aller au contenu principal</a>
+
 <header class="vn-header">
   <div class="vn-header__inner">
     <a href="index.html" class="vn-logo">VillaNova</a>
@@ -27,7 +29,7 @@
   </div>
 </header>
 
-<main>
+<main id="contenu">
   <section class="vn-pagetitle">
     <h1 class="vn-h1">Evenements a venir</h1>
     <p class="vn-subtitle">Spectacles, expositions et rencontres a VilleNova.</p>
@@ -54,7 +56,8 @@
     <p class="vn-counter" aria-live="polite">Chargement de l'agenda...</p>
   </section>
 
-  <section class="vn-list" aria-label="Liste des evenements">
+  <section class="vn-list" aria-labelledby="lbl-liste" aria-busy="true">
+    <h2 id="lbl-liste" class="vn-sr-only">Liste des evenements</h2>
   </section>
 
   <nav class="vn-pagination" aria-label="Pagination" hidden>
