@@ -1,109 +1,148 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Detail evenement - Villanova</title>
-<link rel="preload" href="assets/fonts/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css">
-<script type="module" src="event-detail.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photographies du port industriel — VillaNova</title>
+  <meta name="description" content="Exposition photographique au fonds municipal de VilleNova, du 12 mai au 30 juin. Galerie municipale, accessible PMR, entrée libre.">
+
+  <link rel="preload" href="assets/fonts/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="event-detail.js"></script>
 </head>
 <body>
 
-<a href="#contenu" class="vn-skip">Aller au contenu principal</a>
+  <a href="#contenu" class="vn-skip">Aller au contenu principal</a>
 
-<header class="vn-header">
-  <div class="vn-header__inner">
-    <a href="index.html" class="vn-logo" aria-label="VillaNova - accueil">
-      <span class="vn-logo__mark" aria-hidden="true"></span>
-      <span class="vn-logo__word">VillaNova</span>
-    </a>
-    <nav class="vn-nav" aria-label="Navigation principale">
-      <a href="index.html"><span class="vn-nav__dot" aria-hidden="true"></span>Agenda</a>
-      <a href="#cartographie">Cartographie</a>
-      <a href="#a-propos">A propos</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button class="vn-menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
-      <span aria-hidden="true"></span>
-      <span aria-hidden="true"></span>
-      <span aria-hidden="true"></span>
-    </button>
-  </div>
-</header>
+  <header class="vn-header">
+    <div class="vn-header__inner">
+      <a href="index.html" class="vn-logo" aria-label="VillaNova — accueil">
+        <span class="vn-logo__mark" aria-hidden="true"></span>
+        <span class="vn-logo__word">VillaNova</span>
+      </a>
 
-<nav class="vn-breadcrumb-nav">
-  <ol class="vn-breadcrumb">
-    <li><a href="index.html">Accueil</a></li>
-    <li><a href="index.html?categorie=exposition">Exposition</a></li>
-    <li>Photographies du port industriel</li>
-  </ol>
-</nav>
+      <nav class="vn-nav" aria-label="Navigation principale">
+        <a href="index.html"><span class="vn-nav__dot" aria-hidden="true"></span>Agenda</a>
+        <a href="#cartographie">Cartographie</a>
+        <a href="#a-propos">À propos</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-<main id="contenu" class="vn-event-main">
-  <article class="vn-event">
-    <header class="vn-event-header">
-      <p class="vn-cat">Exposition</p>
-      <h1 class="vn-event-title">Photographies du port industriel</h1>
-      <p class="vn-event-meta">Du 12 mai au 30 juin - Galerie municipale</p>
-    </header>
+      <button class="vn-menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
 
-    <div class="vn-event-content">
-      <div class="vn-event-description">
-        <p>Cette exposition rassemble une trentaine de tirages issus du fonds municipal, autour des activites portuaires de VilleNova entre 1965 et 1995.</p>
-        <p>Les photographes Marie Allard et Henri Leblanc accompagnent le parcours.</p>
-        <p>Une visite guidee est proposee chaque samedi a 14h.</p>
+  <nav class="vn-breadcrumb-nav" aria-label="Fil d’Ariane">
+    <ol class="vn-breadcrumb">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="index.html?categorie=exposition">Exposition</a></li>
+      <li aria-current="page">Photographies du port industriel</li>
+    </ol>
+  </nav>
+
+  <main id="contenu" class="vn-event-main">
+
+    <article class="vn-event">
+      <header class="vn-event-header">
+        <picture>
+          <source type="image/avif"
+                  srcset="assets/images/photographies-port-industriel-hero-mobile.avif 800w,
+                          assets/images/photographies-port-industriel-hero-desktop.avif 1600w"
+                  sizes="(min-width: 768px) 1600px, 800px">
+          <source type="image/webp"
+                  srcset="assets/images/photographies-port-industriel-hero-mobile.webp 800w,
+                          assets/images/photographies-port-industriel-hero-desktop.webp 1600w"
+                  sizes="(min-width: 768px) 1600px, 800px">
+          <img class="vn-event-hero"
+               src="assets/images/photographies-port-industriel-hero-mobile.jpg"
+               srcset="assets/images/photographies-port-industriel-hero-mobile.jpg 800w,
+                       assets/images/photographies-port-industriel-hero-desktop.jpg 1600w"
+               sizes="(min-width: 768px) 1600px, 800px"
+               width="1600" height="900"
+               alt="Vue d’ensemble du port industriel de VilleNova, grues et navires en arrière-plan."
+               decoding="async">
+        </picture>
+        <p class="vn-cat">Exposition</p>
+        <h1 class="vn-h1 vn-event-title">Photographies du port industriel</h1>
+        <p class="vn-event-meta">Du 12 mai au 30 juin · Galerie municipale</p>
+      </header>
+
+      <div class="vn-event-content">
+        <div class="vn-event-description">
+          <p>Cette exposition rassemble une trentaine de tirages issus du fonds municipal, autour des activités portuaires de VilleNova entre 1965 et 1995. Le port industriel, longtemps fermé au public, témoigne d’une mémoire ouvrière encore vive dans les quartiers nord.</p>
+
+          <p>Les photographes Marie Allard et Henri Leblanc accompagnent le parcours à travers leurs propres clichés et des archives inédites de la chambre de commerce.</p>
+
+          <p>Une visite guidée est proposée chaque samedi à 14 h. L’accrochage occupe les deux salles de la galerie municipale, dont une partie reste accessible jusqu’à fin juin.</p>
+        </div>
+
+        <aside class="vn-event-infos" aria-labelledby="lbl-infos">
+          <h2 id="lbl-infos" class="vn-event-infos__title">Infos pratiques</h2>
+
+          <dl class="vn-event-infos__list">
+            <dt>Tarif</dt>
+            <dd>Entrée libre</dd>
+
+            <dt>Horaires</dt>
+            <dd>Du mardi au dimanche, 10 h – 18 h</dd>
+
+            <dt>Adresse</dt>
+            <dd>Galerie municipale, 14 rue de la République, VilleNova</dd>
+
+            <dt>Accessibilité</dt>
+            <dd>Accessible PMR · Sous-titrage non précisé</dd>
+          </dl>
+
+        </aside>
       </div>
+    </article>
 
-      <aside class="vn-event-infos">
-        <h2 class="vn-event-infos__title">Infos pratiques</h2>
-        <dl class="vn-event-infos__list">
-          <dt>Tarif</dt>
-          <dd>Entree libre</dd>
+    <p class="vn-event-back">
+      <a href="index.html" class="vn-event-back__link">← Retour à la liste des événements</a>
+    </p>
 
-          <dt>Horaires</dt>
-          <dd>Du mardi au dimanche, 10h - 18h</dd>
+  </main>
 
-          <dt>Adresse</dt>
-          <dd>Galerie municipale, 14 rue de la Republique</dd>
-
-          <dt>Accessibilite</dt>
-          <dd>Accessible PMR</dd>
-        </dl>
-      </aside>
+  <footer class="vn-footer">
+    <div class="vn-footer__cols">
+      <div>
+        <p class="vn-footer__coltitle">Le service</p>
+        <ul class="vn-footer__list">
+          <li><a href="#a-propos">À propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#newsletter">Newsletter</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="vn-footer__coltitle">Informations</p>
+        <ul class="vn-footer__list">
+          <li><a href="#mentions-legales">Mentions légales</a></li>
+          <li><a href="#confidentialite">Politique de confidentialité</a></li>
+          <li><a href="#credits">Crédits</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="vn-footer__coltitle">Accessibilité</p>
+        <ul class="vn-footer__list">
+          <li><a href="#accessibilite">Déclaration d’accessibilité</a></li>
+          <li><a href="#aide">Aide et navigation</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="vn-footer__coltitle">Partenaires</p>
+        <ul class="vn-footer__list">
+          <li><a href="#villenova">VilleNova, collectivité</a></li>
+          <li><a href="#lieux">Lieux culturels associés</a></li>
+        </ul>
+      </div>
     </div>
-  </article>
-
-  <p class="vn-event-back">
-    <a href="index.html" class="vn-event-back__link">← Retour a la liste des evenements</a>
-  </p>
-</main>
-
-<footer class="vn-footer">
-  <div class="vn-footer__cols">
-    <div>
-      <p class="vn-footer__coltitle">Le service</p>
-      <ul>
-        <li><a href="#a-propos">A propos</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </div>
-    <div>
-      <p class="vn-footer__coltitle">Informations</p>
-      <ul>
-        <li><a href="#mentions-legales">Mentions legales</a></li>
-        <li><a href="#credits">Credits</a></li>
-      </ul>
-    </div>
-    <div>
-      <p class="vn-footer__coltitle">Partenaires</p>
-      <ul>
-        <li><a href="#villenova">VilleNova</a></li>
-      </ul>
-    </div>
-  </div>
-  <p class="vn-footer__sig">Villanova - agenda culturel local - service edite par VilleNova</p>
-</footer>
+    <div class="vn-footer__rule" role="presentation"></div>
+    <p class="vn-footer__sig">VillaNova · agenda culturel local · service édité par VilleNova.</p>
+  </footer>
 
 </body>
 </html>

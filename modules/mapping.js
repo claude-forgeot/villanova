@@ -1,3 +1,13 @@
+// table de correspondance slug api -> nom de fichier image
+const API_SLUG_TO_LOCAL_IMAGE = {
+  "photographies-du-port-industriel": "photographies-port-industriel",
+  "quatuor-a-cordes-salle-des-tilleuls": "quatuor-cordes-tilleuls",
+  "theatre-de-rue-place-de-la-liberte": "theatre-rue-liberte",
+  "atelier-deveil-musical-4-a-7-ans": "atelier-eveil-musical",
+  "initiation-au-tournage-de-poterie": "initiation-poterie",
+  "rencontres-de-la-scene-jeune-creation": "rencontres-jeune-creation",
+};
+
 function formatHour(isoString) {
   const date = new Date(isoString);
   const hours = date.getHours();
@@ -5,7 +15,12 @@ function formatHour(isoString) {
   return minutes === 0 ? `${hours} h` : `${hours} h ${String(minutes).padStart(2, "0")}`;
 }
 
-// transforme un event api en objet utilisable pour l'affichage
+function resolveImageSlug(rawSlug) {
+  if (!rawSlug) return "";
+  if (Object.values(API_SLUG_TO_LOCAL_IMAGE).includes(rawSlug)) return rawSlug;
+  return API_SLUG_TO_LOCAL_IMAGE[rawSlug] ?? "";
+}
+
 export function mapEvent(rawEvent) {
   const keyword = (rawEvent.keywords?.[0] ?? "").toLowerCase();
   const category = keyword ? keyword[0].toUpperCase() + keyword.slice(1) : "";
@@ -19,17 +34,21 @@ export function mapEvent(rawEvent) {
 
   const paragraphs = (rawEvent.longDescription ?? "")
     .split(/\n+/)
-    .map((p) => p.trim())
+    .map((paragraph) => paragraph.trim())
     .filter(Boolean);
+
+  const eventSlug = rawEvent.slug ?? "";
 
   return {
     id: String(rawEvent.uid ?? ""),
-    slug: rawEvent.slug ?? "",
+    slug: eventSlug,
     title: rawEvent.title ?? "",
     description: rawEvent.description ?? "",
     longDescriptionParagraphs: paragraphs.length > 0
       ? paragraphs
       : [rawEvent.description].filter(Boolean),
+    imageSlug: resolveImageSlug(eventSlug),
+    imageAlt: rawEvent.imageAlt ?? rawEvent.title ?? "",
     category,
     categorySlug: keyword,
     locationName: rawEvent.location?.name ?? "",
