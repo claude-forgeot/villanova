@@ -1,17 +1,25 @@
 const EVENTS_PER_PAGE = 3;
 const SEARCH_DEBOUNCE_MS = 300;
 
-function counterMessage(total) {
-  if (total === 0) return "Aucun evenement ne correspond a votre selection.";
-  if (total === 1) return "1 evenement correspond a votre selection.";
-  return `${total} evenements correspondent a votre selection.`;
+function counterMessage(visibleCount, totalAfterFilters) {
+  if (totalAfterFilters === 0) return "Aucun événement ne correspond à votre sélection.";
+  if (totalAfterFilters === 1) return "1 événement correspond à votre sélection.";
+  return `${totalAfterFilters} événements correspondent à votre sélection.`;
 }
 
 function normalizeForSearch(input) {
   return input.toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "");
 }
 
-export function initFilters({ chipsContainer, searchInput, paginationNav, counterEl, listEl, allEvents, renderList }) {
+export function initFilters({
+  chipsContainer,
+  searchInput,
+  paginationNav,
+  counterEl,
+  listEl,
+  allEvents,
+  renderList,
+}) {
   const chips = Array.from(chipsContainer.querySelectorAll(".vn-chip"));
   const previousButton = paginationNav.querySelector('[data-action="prev"]');
   const nextButton = paginationNav.querySelector('[data-action="next"]');
@@ -29,29 +37,31 @@ export function initFilters({ chipsContainer, searchInput, paginationNav, counte
   function eventsAfterFilters() {
     const categoryFiltered = selectedCategorySlugs.length === 0
       ? allEvents
-      : allEvents.filter((e) => selectedCategorySlugs.includes(e.categorySlug));
+      : allEvents.filter((event) => selectedCategorySlugs.includes(event.categorySlug));
 
     if (searchQuery === "") return categoryFiltered;
-    const q = normalizeForSearch(searchQuery);
-    return categoryFiltered.filter((e) => normalizeForSearch(e.title).includes(q));
+    const normalizedQuery = normalizeForSearch(searchQuery);
+    return categoryFiltered.filter((event) =>
+      normalizeForSearch(event.title).includes(normalizedQuery)
+    );
   }
 
-  function pageCountFor(total) {
-    return Math.max(1, Math.ceil(total / EVENTS_PER_PAGE));
+  function pageCountFor(totalCount) {
+    return Math.max(1, Math.ceil(totalCount / EVENTS_PER_PAGE));
   }
 
-  function refresh() {
-    const filtered = eventsAfterFilters();
-    const totalPages = pageCountFor(filtered.length);
+  function renderPipeline() {
+    const filteredEvents = eventsAfterFilters();
+    const totalPages = pageCountFor(filteredEvents.length);
     if (currentPage > totalPages) currentPage = totalPages;
 
-    const start = (currentPage - 1) * EVENTS_PER_PAGE;
-    const pageEvents = filtered.slice(start, start + EVENTS_PER_PAGE);
+    const startIndex = (currentPage - 1) * EVENTS_PER_PAGE;
+    const eventsForPage = filteredEvents.slice(startIndex, startIndex + EVENTS_PER_PAGE);
 
-    renderList(pageEvents, listEl);
-    counterEl.textContent = counterMessage(filtered.length);
+    renderList(eventsForPage, listEl);
+    counterEl.textContent = counterMessage(eventsForPage.length, filteredEvents.length);
 
-    const showPagination = filtered.length > EVENTS_PER_PAGE;
+    const showPagination = filteredEvents.length > EVENTS_PER_PAGE;
     paginationNav.hidden = !showPagination;
     paginationStatus.textContent = `Page ${currentPage} sur ${totalPages}`;
     previousButton.disabled = currentPage <= 1;
@@ -63,33 +73,34 @@ export function initFilters({ chipsContainer, searchInput, paginationNav, counte
       const wasPressed = chip.getAttribute("aria-pressed") === "true";
       chip.setAttribute("aria-pressed", wasPressed ? "false" : "true");
       selectedCategorySlugs = chips
-        .filter((c) => c.getAttribute("aria-pressed") === "true")
-        .map((c) => c.dataset.category);
+        .filter((candidate) => candidate.getAttribute("aria-pressed") === "true")
+        .map((candidate) => candidate.dataset.category);
       currentPage = 1;
-      refresh();
+      renderPipeline();
     });
   }
 
-  let debounceTimer = null;
+  // debounce de la recherche
+  let searchDebounceTimer = null;
   searchInput.addEventListener("input", () => {
-    clearTimeout(debounceTimer);
-    debounceTimer = setTimeout(() => {
+    clearTimeout(searchDebounceTimer);
+    searchDebounceTimer = setTimeout(() => {
       searchQuery = searchInput.value.trim();
       currentPage = 1;
-      refresh();
+      renderPipeline();
     }, SEARCH_DEBOUNCE_MS);
   });
 
   previousButton.addEventListener("click", () => {
     if (currentPage > 1) {
       currentPage -= 1;
-      refresh();
+      renderPipeline();
     }
   });
   nextButton.addEventListener("click", () => {
     currentPage += 1;
-    refresh();
+    renderPipeline();
   });
 
-  refresh();
+  renderPipeline();
 }
