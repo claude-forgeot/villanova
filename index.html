@@ -1,101 +1,125 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="agenda culturel a VilleNova">
-<title>Villanova - agenda</title>
-<link rel="preload" href="assets/fonts/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css">
-<script type="module" src="script.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VillaNova — Événements à venir</title>
+  <meta name="description" content="Agenda culturel à VilleNova : spectacles, expositions, ateliers et festivals à venir.">
+
+  <link rel="preload" href="assets/fonts/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="script.js"></script>
 </head>
 <body>
 
-<a href="#contenu" class="vn-skip">Aller au contenu principal</a>
+  <a href="#contenu" class="vn-skip">Aller au contenu principal</a>
 
-<header class="vn-header">
-  <div class="vn-header__inner">
-    <a href="index.html" class="vn-logo" aria-label="VillaNova - accueil">
-      <span class="vn-logo__mark" aria-hidden="true"></span>
-      <span class="vn-logo__word">VillaNova</span>
-    </a>
-    <nav class="vn-nav" aria-label="Navigation principale">
-      <a href="index.html" aria-current="page"><span class="vn-nav__dot" aria-hidden="true"></span>Agenda</a>
-      <a href="#cartographie">Cartographie</a>
-      <a href="#a-propos">A propos</a>
-      <a href="#contact">Contact</a>
+  <header class="vn-header">
+    <div class="vn-header__inner">
+      <a href="index.html" class="vn-logo" aria-label="VillaNova — accueil">
+        <span class="vn-logo__mark" aria-hidden="true"></span>
+        <span class="vn-logo__word">VillaNova</span>
+      </a>
+
+      <nav class="vn-nav" aria-label="Navigation principale">
+        <a href="index.html" aria-current="page"><span class="vn-nav__dot" aria-hidden="true"></span>Agenda</a>
+        <a href="#cartographie">Cartographie</a>
+        <a href="#a-propos">À propos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="vn-menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <section class="vn-pagetitle" aria-labelledby="titre-page">
+      <h1 class="vn-h1" id="titre-page">Événements à venir</h1>
+      <p class="vn-subtitle">Spectacles, expositions et rencontres à VilleNova.</p>
+    </section>
+
+    <section class="vn-filters" aria-label="Filtres et recherche">
+      <div class="vn-filterblock" role="group" aria-labelledby="lbl-categorie">
+        <div class="vn-filterlabel" id="lbl-categorie">Catégorie</div>
+        <div class="vn-chiprow">
+          <button class="vn-chip" type="button" aria-pressed="false">Concert</button>
+          <button class="vn-chip" type="button" aria-pressed="false">Exposition</button>
+          <button class="vn-chip" type="button" aria-pressed="false">Spectacle</button>
+          <button class="vn-chip" type="button" aria-pressed="false">Famille</button>
+          <button class="vn-chip" type="button" aria-pressed="false">Atelier</button>
+          <button class="vn-chip" type="button" aria-pressed="false">Festival</button>
+        </div>
+      </div>
+
+      <div class="vn-searchblock">
+        <label for="recherche" class="vn-filterlabel">Rechercher</label>
+        <input type="search"
+               id="recherche"
+               class="vn-search"
+               placeholder="Titre d’un événement…"
+               autocomplete="off">
+      </div>
+
+      <p class="vn-counter" aria-live="polite">Chargement de l’agenda…</p>
+    </section>
+
+    <section class="vn-list" aria-labelledby="lbl-liste" aria-busy="true">
+      <h2 id="lbl-liste" class="vn-sr-only">Liste des événements</h2>
+    </section>
+
+    <nav class="vn-pagination" aria-label="Pagination de la liste" hidden>
+      <button class="vn-pagination__btn" type="button" data-action="prev" disabled>Précédent</button>
+      <p class="vn-pagination__status" aria-live="polite">Page 1 sur 1</p>
+      <button class="vn-pagination__btn" type="button" data-action="next" disabled>Suivant</button>
     </nav>
-    <button class="vn-menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
-      <span aria-hidden="true"></span>
-      <span aria-hidden="true"></span>
-      <span aria-hidden="true"></span>
-    </button>
-  </div>
-</header>
 
-<main id="contenu">
-  <section class="vn-pagetitle">
-    <h1 class="vn-h1">Evenements a venir</h1>
-    <p class="vn-subtitle">Spectacles, expositions et rencontres a VilleNova.</p>
-  </section>
+    <noscript>
+      <p class="vn-list__empty">L’agenda VillaNova s’affiche dynamiquement avec JavaScript. Activez JavaScript pour consulter la liste des événements en temps réel.</p>
+    </noscript>
 
-  <section class="vn-filters" aria-label="Filtres et recherche">
-    <div class="vn-filterblock" aria-labelledby="lbl-categorie">
-      <div class="vn-filterlabel" id="lbl-categorie">Categorie</div>
-      <div class="vn-chiprow">
-        <button class="vn-chip" type="button" aria-pressed="false">Concert</button>
-        <button class="vn-chip" type="button" aria-pressed="false">Exposition</button>
-        <button class="vn-chip" type="button" aria-pressed="false">Spectacle</button>
-        <button class="vn-chip" type="button" aria-pressed="false">Famille</button>
-        <button class="vn-chip" type="button" aria-pressed="false">Atelier</button>
-        <button class="vn-chip" type="button" aria-pressed="false">Festival</button>
+  </main>
+
+  <footer class="vn-footer">
+    <div class="vn-footer__cols">
+      <div>
+        <p class="vn-footer__coltitle">Le service</p>
+        <ul class="vn-footer__list">
+          <li><a href="#a-propos">À propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#newsletter">Newsletter</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="vn-footer__coltitle">Informations</p>
+        <ul class="vn-footer__list">
+          <li><a href="#mentions-legales">Mentions légales</a></li>
+          <li><a href="#confidentialite">Politique de confidentialité</a></li>
+          <li><a href="#credits">Crédits</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="vn-footer__coltitle">Accessibilité</p>
+        <ul class="vn-footer__list">
+          <li><a href="#accessibilite">Déclaration d’accessibilité</a></li>
+          <li><a href="#aide">Aide et navigation</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="vn-footer__coltitle">Partenaires</p>
+        <ul class="vn-footer__list">
+          <li><a href="#villenova">VilleNova, collectivité</a></li>
+          <li><a href="#lieux">Lieux culturels associés</a></li>
+        </ul>
       </div>
     </div>
-
-    <div class="vn-searchblock">
-      <label for="recherche" class="vn-filterlabel">Rechercher</label>
-      <input type="search" id="recherche" class="vn-search" placeholder="Titre d'un evenement..." autocomplete="off">
-    </div>
-
-    <p class="vn-counter" aria-live="polite">Chargement de l'agenda...</p>
-  </section>
-
-  <section class="vn-list" aria-labelledby="lbl-liste" aria-busy="true">
-    <h2 id="lbl-liste" class="vn-sr-only">Liste des evenements</h2>
-  </section>
-
-  <nav class="vn-pagination" aria-label="Pagination" hidden>
-    <button class="vn-pagination__btn" type="button" data-action="prev" disabled>Precedent</button>
-    <p class="vn-pagination__status" aria-live="polite">Page 1 sur 1</p>
-    <button class="vn-pagination__btn" type="button" data-action="next" disabled>Suivant</button>
-  </nav>
-</main>
-
-<footer class="vn-footer">
-  <div class="vn-footer__cols">
-    <div>
-      <p class="vn-footer__coltitle">Le service</p>
-      <ul>
-        <li><a href="#a-propos">A propos</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </div>
-    <div>
-      <p class="vn-footer__coltitle">Informations</p>
-      <ul>
-        <li><a href="#mentions-legales">Mentions legales</a></li>
-        <li><a href="#credits">Credits</a></li>
-      </ul>
-    </div>
-    <div>
-      <p class="vn-footer__coltitle">Partenaires</p>
-      <ul>
-        <li><a href="#villenova">VilleNova</a></li>
-      </ul>
-    </div>
-  </div>
-  <p class="vn-footer__sig">Villanova - agenda culturel local - service edite par VilleNova</p>
-</footer>
+    <div class="vn-footer__rule" role="presentation"></div>
+    <p class="vn-footer__sig">VillaNova · agenda culturel local · service édité par VilleNova.</p>
+  </footer>
 
 </body>
 </html>
